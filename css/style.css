@@ -1,0 +1,524 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: serif;
+    
+}
+
+
+
+.navBar{
+    width: 70%;
+    margin: 10px auto;
+}
+
+.navBar ul a{
+    text-decoration: none;
+    color:#d4d4d4e5;
+    float:right;
+    margin-right: 40px;
+}
+
+.icon{
+    color:white;
+    font-weight: 500;
+    font-size: 20px;
+   position: relative;
+    transform: translateY(15px); 
+}
+
+.navBar ul li{
+    list-style-type:none;
+}
+
+.navBar ul li a:hover{
+    color:white;
+    transform: scale(1.1);
+}
+
+
+
+
+
+/* Hero section*/
+
+.background{
+
+    background-image: url("/images/home.png");
+    background-repeat: no-repeat;
+    background-size:cover;
+    height:100vh;
+    padding-top: 15px;
+}
+
+.header1{
+    font-size: 75px;
+    font-weight: 600;
+    color:white;
+}
+
+
+.home-btn{
+ background-color: rgba(0, 0, 0, 0);
+ border:2px solid #D4D4D4;
+ color:#b2b1b1;
+ padding:10px 20px;
+ font-size: 18px;
+ margin-top: 50px;
+}
+
+.home-btn:hover{
+    background-color: #fff;
+    color: black;
+}
+
+.home{
+    position: absolute;
+    top:50%;
+    transform: translate(100%,-50%);
+    text-align: center;
+}
+
+
+
+
+
+
+
+/* Story section  */
+
+.storyContent{
+    width:75%;
+    margin:150px auto;
+    margin-top: 180px;
+   
+}
+
+.storyText{
+    float: left;
+    width:50%;
+}
+
+.storyImg img{
+    width:550px;
+    margin-left: 50px;
+}
+
+.btn-story{
+    padding:10px 20px;
+    margin-top:20px;
+
+    background-color: #fff;
+    color:#b2b1b1;
+    text-transform: capitalize;
+    border:1px solid #D4D4D4;
+
+    font-size: 1.1rem;
+}
+
+.btn-story:hover{
+    background-color: #fba75d;
+    color:aliceblue;
+}
+
+
+
+
+
+
+
+
+/* Offer section */
+
+.offerBack{
+    background-color: #F8F9FA;
+    padding-bottom: 60px;
+    padding-top: 80px;
+}
+
+.offerContent{
+    width:80%;
+    margin:50px auto ;
+
+}
+
+.cards{
+    width:31%;
+    float:left;
+    margin-left: 8px;
+    text-align: center;
+    background-color: #fff;
+    padding-bottom: 25px;
+}
+
+
+.clr{
+    clear: both;
+}
+
+.cardImg{
+    margin-bottom:50px;
+}
+
+.price{
+    color:#fba75d;
+    margin-bottom: 15px;
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 30px;
+}
+
+.spans{
+    text-align: center;
+    margin-top:70px;
+}
+
+.dot{
+    display: inline-block;
+    margin-right: 10px;
+    background-color: #b2b1b1;
+    border-radius: 50%;
+    height: 10px;
+    width: 10px;
+}
+
+.active{
+    background-color: #fdad65;
+}
+
+
+
+
+
+
+
+
+
+/* Menu section */
+
+.menuBack{
+    margin-block: 90px;
+}
+
+.menuContent{
+    width:70%;
+    margin:50px auto;
+
+}
+
+.menu-top{
+    text-align: center;
+}
+
+.menu-card{
+    width:48%;
+    float:left;
+    margin-right: 10px;
+}
+
+.menu-cards .menu-card img{
+    width:100px;
+    border-radius: 50%;
+    float:left;
+    margin-right: 15px;
+}
+
+.btns{
+    margin-bottom: 50px;
+    margin-top: 30px;
+}
+
+.menu-btn{
+    background-color: white;
+    border:2px solid #b2b1b1;
+    color: #b2b1b1;
+    padding:10px 18px;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.menu-cards{
+    margin-bottom: 30px;
+}
+
+.menu-btn:hover{
+    border:2px solid black;
+    color:black;
+}
+
+
+
+
+
+
+
+
+
+/*Gallery section */
+
+.galleryBack{
+    width:70%;
+    margin:90px auto;
+}
+
+.gallTop{
+    text-align: center;
+
+}
+ 
+.lines{
+    
+    margin-top: 70px;
+}
+
+.lines .picLine img{
+    float: left;
+    margin-right: 10px;
+    margin-top:10px;
+    width:31%;
+}
+
+
+
+
+
+
+
+/* Contact section */
+
+.contactBack{
+    background-color: #F8F9FA;
+    padding-top: 90px;
+    padding-bottom: 30px;
+}
+
+.contactContent{
+    width:65%;
+    margin:50px auto;
+}
+
+.contactTop{
+    text-align: center;
+}
+
+.contactForm{
+    margin-top: 50px;
+    float: left;
+    margin-right: 120px;
+}
+
+.formGroup{
+    background-color:#e6e6e6;
+    width:600px;
+    font-size: 18px;
+    border:none;
+    margin-top: 20px;
+    padding:15px;
+}
+
+
+
+.contact-btn{
+    font-size: 18px;
+}
+
+
+.contactForm input:focus{
+    outline: none;
+}
+
+.contactForm textarea:focus{
+    outline: none;
+}
+
+.contactLocation img{
+    width:400px;
+}
+
+
+.contactLocation{
+    margin-top: 80px;
+}
+
+.Location{
+    margin-top: 20px;
+    font-family: "Raleway", sans-serif;
+    font-weight: 300px;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.orangeEmail{
+    color:#f8943d;
+}
+
+
+.googleMap{
+    text-align: center;
+    background-color: #e8eaed;
+    padding-bottom: 30px;
+} 
+
+.googleMap iframe{
+    margin-top: 60px;
+    width:40%;
+    height:300px;
+}
+
+
+
+
+
+
+
+
+/* About Us section */
+
+
+.aboutBack{
+    background-color: #222;
+    color:rgba(255, 255, 255, 0.3);
+}
+
+.aboutContent{
+    width:70%;
+    margin:0 auto;
+    padding-top:90px;
+    padding-bottom: 50px;
+    font-size: 17px;
+}
+
+.col{
+    width:20%;
+    float: left;
+}
+
+.firstCol{
+    width:29%;
+    float: left;
+    margin-right: 80px;
+}
+
+.aboutGroup{
+    margin-top: 15px;
+}
+
+.cols .col a{
+    text-decoration: none;
+    color:rgba(255, 255, 255, 0.3);
+}
+
+.cols .col li{
+    list-style-type: none;
+    margin-top: 15px;
+}
+
+
+.spans{
+    margin-top: 100px;
+    margin-bottom: 70px;
+}
+
+.ico{
+    font-size: 30px;
+    margin-right: 20px;
+    display: inline-block;
+    transition: all 0.5s ease-out;
+
+    width:60px;
+    height:60px;
+
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.spans .ico:hover{
+    color:#e6e6e6;
+}
+
+.rights{
+    text-align: center;
+}
+
+.spans .ico i{
+    position: relative;
+    /* top:80px; */
+    transform: translateY(15px);
+}
+
+
+
+
+
+
+
+
+/* Utility cards*/
+
+
+.trans{
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.grey{
+   color: #b2b1b1;
+   font-weight: 270;
+   margin-bottom: 10px;
+   font-size: 1.2rem;
+}
+
+
+.font-header2{
+    font-weight: 300;
+    margin-bottom: 20px;
+    font-size: 3rem;
+     margin-bottom: 10px;
+}
+
+.font-header1{
+    font-size: 56px;
+    font-weight: 300;
+     margin-bottom: 10px;
+} 
+
+.font-header3{
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.center{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+
+.orange-btn{
+    color: #fff;
+    background-color: RGB(253, 164, 3);
+    border:none;
+    padding:10px 20px;
+    margin-block: 20px;
+}
+
+.extra{
+    font-size: 24px;
+}
+
+
+.bolder{
+    font-weight: 900;
+    margin-bottom:20px;
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.bold{
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.6);
+}
